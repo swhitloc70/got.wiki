@@ -39,6 +39,7 @@
 6. Tyrion slaps Joffrey
 7. Joffrey dies
 8. Danny walks into the fire and gets dragons
+9. Viserys gets gold dumped on his head.
 
 
 ## Lands
