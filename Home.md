@@ -26,6 +26,7 @@
 23. Sam
 24. Dothraki
 25. Catelyn Stark
+26. Jorah Mormont
 
 
 
