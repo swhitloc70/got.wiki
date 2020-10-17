@@ -25,6 +25,7 @@
 22. Kal Drago
 23. Sam
 24. Dothraki
+25. Catelyn Stark
 
 
 
