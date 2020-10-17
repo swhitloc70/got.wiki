@@ -21,6 +21,10 @@
 18. Varys - Master of Whisperers
 19. Lady Brienne
 20. The Hound
+21. Dragons
+22. Kal Drago
+23. Sam
+24. Dothraki
 
 
 
@@ -32,6 +36,7 @@
 5. Ned Stark gets his head cut off.
 6. Tyrion slaps Joffrey
 7. Joffrey dies
+8. Danny walks into the fire and gets dragons
 
 
 ## Lands
